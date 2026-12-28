@@ -1,12 +1,45 @@
-# Ignore the contents of the _site directory
-_site/
-
-# Ignore the directory for local files during development
-local/
-
-# Ignore the Gemfile that is generated
-Gemfile.lock
-
-# Ingore files created by npm
-node_modules
-package-lock.json
+# Only the public site and its editable source belong in this repository.
+*
+!/.gitignore
+!/.nojekyll
+!/LICENSE
+!/README.md
+!/index.html
+!/about.html
+!/about/
+!/about/index.html
+!/research/
+!/research/index.html
+!/publications/
+!/publications/index.html
+!/projects/
+!/projects/index.html
+!/portfolio/
+!/portfolio/index.html
+!/experience/
+!/experience/index.html
+!/teaching/
+!/teaching/index.html
+!/cv/
+!/cv/index.html
+!/resume/
+!/resume/index.html
+!/news/
+!/news/index.html
+!/achievements/
+!/achievements/index.html
+!/site-src/
+!/site-src/build.py
+!/site-src/content.py
+!/assets/
+!/assets/site/
+!/assets/site/site.css
+!/assets/site/site.js
+!/assets/site/portrait.jpg
+!/assets/site/certificates/
+!/assets/site/certificates/*.pdf
+!/assets/site/certificates/*.jpeg
+!/assets/site/certificates/*.jpg
+!/assets/site/certificates/*.png
+!/assets/site/certificates/previews/
+!/assets/site/certificates/previews/*.jpg
