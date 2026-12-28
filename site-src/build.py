@@ -86,7 +86,7 @@ def home():
                     .replace('MIAI Excellence Scholarship', '<strong>MIAI Excellence Scholarship</strong>') + '</p>' for p in c.ABOUT)
     education = "".join(f'''<article class="education-card"><span class="eyebrow">{e(date)}</span><h3>{e(degree)}</h3>
         <p class="muted">{e(school)}</p><p>{e(detail)}</p>{link(url, 'Thesis record ↗', 'text-link') if url else ''}</article>'''
-        for date, degree, school, detail, url in reversed(c.EDUCATION))
+        for date, degree, school, detail, url in c.EDUCATION)
     return f'''<section class="hero"><div class="hero-inner container"><div class="hero-copy">
       <div class="eyebrow light"><span class="status-dot"></span> Toulouse, France</div>
       <h1>Ghadeer<br>Shaaban<span class="accent">.</span></h1>
