@@ -17,7 +17,7 @@ def link(url, label, cls=""):
 
 
 NAV = [("", "About"), ("research/", "Research & Development"),
-       ("experience/", "Experience"), ("news/", "News"),
+       ("experience/", "Experience"),
        ("achievements/", "Achievements")]
 
 
@@ -47,7 +47,7 @@ def shell(title, route, body):
     </div>
   </header>
   <main id="main">{body}</main>
-  <footer class="footer"><div class="container"><span>Ghadeer Shaaban</span><span>Localization · Control · Robotics</span></div></footer>
+  <footer class="footer"><div class="container"><span>Ghadeer Shaaban</span></div></footer>
 </body>
 </html>'''
 
@@ -68,22 +68,8 @@ def profile_directory():
     return f'<div class="profile-directory"><h3>Find me online</h3><div class="profile-buttons">{buttons}</div></div>'
 
 
-def news_card(item):
-    date, category, title, description = item
-    return f'''<article class="news-card"><div class="news-date">{e(date)}</div>
-      <h3>{e(title)}</h3><p>{e(description)}</p></article>'''
-
-
 def home():
-    about = "".join('<p>' + e(p).replace('R&amp;D Localization Engineer', '<strong>R&amp;D Localization Engineer</strong>')
-                    .replace('factor graph optimization', '<strong>factor graph optimization</strong>')
-                    .replace('Kalman filtering', '<strong>Kalman filtering</strong>')
-                    .replace('PhD in Automatic Control', '<strong>PhD in Automatic Control</strong>')
-                    .replace('EEATS Doctoral School PhD Prize', '<strong>EEATS Doctoral School PhD Prize</strong>')
-                    .replace('eight articles', '<strong>eight articles</strong>')
-                    .replace('University of Ottawa', '<strong>University of Ottawa</strong>')
-                    .replace('ranked first', '<strong>ranked first</strong>')
-                    .replace('MIAI Excellence Scholarship', '<strong>MIAI Excellence Scholarship</strong>') + '</p>' for p in c.ABOUT)
+    about = "".join('<p>' + e(p) + '</p>' for p in c.ABOUT)
     education = "".join(f'''<article class="education-card"><span class="eyebrow">{e(date)}</span><h3>{e(degree)}</h3>
         <p class="muted">{e(school)}</p><p>{e(detail)}</p>{link(url, 'Thesis record ↗', 'text-link') if url else ''}</article>'''
         for date, degree, school, detail, url in c.EDUCATION)
@@ -134,11 +120,6 @@ def experience():
       + f'<section class="section soft" id="teaching"><div class="container"><h2>Teaching & supervision</h2><p class="section-lead">124.34 certified tutorial-equivalent hours at Grenoble INP and UGA PhITEM.</p><div class="education-grid">{teaching}</div></div></section>')
 
 
-def news():
-    return (page_intro('', 'News', '')
-      + '<section class="section container"><div class="news-grid">' + ''.join(news_card(n) for n in c.NEWS) + '</div></section>')
-
-
 def achievements():
     cards = "".join(f'''<article class="certificate-card"><a class="certificate-image" href="../assets/site/certificates/{e(file)}" aria-label="Open {e(title)} certificate">
       <img src="../assets/site/certificates/previews/{e(preview)}" alt="Preview of {e(title)} certificate" loading="lazy"></a>
@@ -162,7 +143,7 @@ def achievements():
 
 def main():
     pages = [("", "About", home()), ("research/", "Research & Development", research()),
-             ("experience/", "Experience", experience()), ("news/", "News", news()),
+             ("experience/", "Experience", experience()),
              ("achievements/", "Achievements", achievements())]
     for route, title, body in pages:
         output = ROOT / route / 'index.html'

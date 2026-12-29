@@ -1,6 +1,6 @@
 # Ghadeer Shaaban · Personal website
 
-A responsive static website for research, engineering experience, news and selected certificates. The published pages require no Ruby, Jekyll or JavaScript framework.
+A responsive static website for research, engineering experience and selected certificates. The published pages require no Ruby, Jekyll or JavaScript framework.
 
 ## Preview locally
 
@@ -14,7 +14,7 @@ Open http://localhost:4000. Press Ctrl+C to stop the server.
 
 ## Edit the content
 
-1. Edit `site-src/content.py` for the About text, publications, projects, experience, teaching, news, education and certificates.
+1. Edit `site-src/content.py` for the About text, publications, projects, experience, teaching, education and certificates.
 2. Edit `site-src/build.py` for page structure and navigation.
 3. Edit `assets/site/site.css` for colors and responsive styles. Gallery controls live in `assets/site/site.js`.
 4. Regenerate the HTML with `python site-src/build.py`, then refresh the browser.

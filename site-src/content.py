@@ -15,8 +15,9 @@ PROFILES = [
 
 ABOUT = [
     "I am an R&D Localization Engineer at TLD Robotics. I work on factor graph optimization and Kalman filtering for precise localization.",
-    "I hold a PhD in Automatic Control from Université Grenoble Alpes and received the EEATS Doctoral School PhD Prize for my 2025 thesis. My research includes eight articles in journals and conferences in automatic control, a funded research visit to the University of Ottawa (Canada), and a project with Thales on hybrid navigation systems.",
-    "At Grenoble INP, I also teach master’s-level lab sessions in control and robotics. During my master’s program at Grenoble INP – Ense³, I ranked first in my class and received the MIAI Excellence Scholarship.",
+    "I hold a PhD in Automatic Control from Université Grenoble Alpes. My 2025 thesis received the EEATS Doctoral School PhD Prize.",
+    "I published eight journal and conference papers in automatic control. I also completed a funded research visit to the University of Ottawa in Canada.",
+    "During my PhD, I taught master’s-level lab sessions in control and robotics at Grenoble INP. I ranked first in my master’s class at Grenoble INP – Ense³ and received the MIAI Excellence Scholarship.",
 ]
 
 PUBLICATIONS = [
@@ -60,30 +61,6 @@ EDUCATION = [
     ("2013 – 2018", "BSc in Electronic Systems Engineering", "Higher Institute for Applied Sciences and Technology", "Ranked first across five academic years.", ""),
 ]
 
-NEWS = [
-    ("Dec 2026", "Award", "EEATS Doctoral School PhD Prize", "Recognized for the 2025 thesis on navigation under unknown input and cyber-physical security."),
-    ("Sep 2026", "Career", "Joined TLD Robotics", "Started work as an R&D Localization Engineer in Toulouse, focusing on sensor fusion and precise localization."),
-    ("Dec 2025", "Research", "Paper at IEEE CDC", "A joint Control Systems Letters contribution on position, velocity and attitude estimation was presented by the thesis supervisor in Rio de Janeiro."),
-    ("Oct 2025", "Career", "Joined HyLight", "Started as a Guidance, Navigation and Control Engineer working on a hydrogen-powered airship."),
-    ("Sep 2025", "Milestone", "PhD thesis defended", "Defended the thesis at Université Grenoble Alpes on 12 September 2025."),
-    ("Jul 2025", "Community", "International Physics Olympiad volunteer", "Served as team guide for the Slovenian delegation in Paris."),
-    ("Jun 2025", "Conference", "European Control Conference", "Presented research on secure attitude estimation and vehicle dynamics security in Thessaloniki. Chaired Sensor and Signal Fusion and co-chaired Fault Tolerant Systems."),
-    ("Jul–Oct 2024", "Research", "Research visit to Ottawa", "Completed a Mitacs-funded research visit on the security of ground-vehicle navigation."),
-    ("Sep 2024", "Conference", "MICNON in Lyon", "Presented work on Q-learning for adaptive Kalman filtering and inertial navigation."),
-    ("Jul 2024", "Conference", "American Control Conference", "Presented work on MARG attitude estimation in Toronto."),
-    ("May 2024", "Conference", "SAGIP Annual Congress", "Presented attitude estimation with unknown input at INSA Lyon."),
-    ("Aug 2023", "Training", "International Summer School of Automatic Control", "Attended the 44th edition in Grenoble."),
-    ("Jun 2023", "Training", "EECI International Graduate School on Control", "Attended the M19 course on nonlinear observer design in Cagliari."),
-    ("2023", "Research", "Conference and doctoral presentations", "Presented attitude estimation work at IPIN and SYNOBS, and posters at the EEATS Doctoral Day and GIPSA-lab Laboratory Day."),
-    ("Oct 2022", "Milestone", "Started doctoral research", "Began the PhD in Automatic Control at Université Grenoble Alpes and GIPSA-lab."),
-    ("Jun 2022", "Milestone", "Master’s thesis defense", "Defended the MARS master’s thesis at Grenoble INP – Ense³."),
-    ("Feb 2022", "Research", "Master’s research internship", "Started work at GIPSA-lab on adaptive Kalman filtering and hybrid navigation with Thales."),
-    ("Sep 2021", "Milestone", "Started the MARS master’s program", "Joined Grenoble INP – Ense³ to study mobile, autonomous and robotic systems."),
-    ("2021", "Community", "National examination preparation", "One of three contributors to the final physics examination for the second session of the Syrian national baccalaureate."),
-    ("Apr 2021", "Outreach", "Map of Control Theory in Arabic", "Co-translated Brian Douglas’s Map of Control Theory into Arabic."),
-    ("2019", "Community", "National C++ training camp", "Led the organization of a four-week problem-solving camp for more than 100 students from Syrian universities."),
-]
-
 CERTIFICATES = [
     ("Dec 2026", "EEATS Doctoral School PhD Prize", "Université Grenoble Alpes", "eeats-prize.jpg", "eeats-prize.jpg"),
     ("14 Jul 2019", "ICPC Contest Judge", "Damascus University Collegiate Programming Contest", "staff-judge.png", "staff-judge.jpg"),
@@ -95,8 +72,8 @@ CERTIFICATES = [
 
 ACADEMIC_RECORDS = [
     ("2026", "EEATS Doctoral School PhD Prize", "Université Grenoble Alpes", "Awarded for the quality, originality and scientific impact of the doctoral research defended in 2025."),
-    ("2021–2022", "MSc in Mobile, Autonomous and Robotic Systems", "Grenoble INP – Ense³", "Graduated first out of 16 students with 16.84/20 and the Très Bien distinction. Received the MIAI Excellence Scholarship."),
-    ("2013–2018", "BSc in Electronic Systems Engineering", "HIAST, Damascus", "Graduated with 92.03% and the Excellent distinction. Ranked first in every academic year."),
+    ("2021–2022", "First in the MSc Class", "MSc in Mobile, Autonomous and Robotic Systems · Grenoble INP – Ense³", "Graduated first out of 16 students with 16.84/20 and the Très Bien distinction. Received the MIAI Excellence Scholarship."),
+    ("2013–2018", "First in Every BSc Academic Year", "BSc in Electronic Systems Engineering · HIAST, Damascus", "Graduated with 92.03% and the Excellent distinction. Ranked first in all five academic years."),
 ]
 
 GRANTS = [
